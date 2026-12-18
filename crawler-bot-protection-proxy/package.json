@@ -8,6 +8,7 @@
   },
   "scripts": {
     "start": "node dist/index.js",
+    "start:doppler": "doppler run -- node dist/index.js",
     "dev": "tsx watch src/index.ts",
     "build": "tsc",
     "postbuild": "echo 'Build completed successfully'",
